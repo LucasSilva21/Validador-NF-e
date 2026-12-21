@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe35990111222333000181550010000010101876543211" versao="4.00">
+      <ide><cUF>35</cUF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>1010</nNF>
+        <dhEmi>2099-01-01T10:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+      <emit><CNPJ>11222333000181</CNPJ><xNome>Ferragens Exemplo Ltda (FICTICIA)</xNome>
+        <enderEmit><UF>SP</UF></enderEmit></emit>
+      <dest><CNPJ>44555666000181</CNPJ><xNome>Cliente Ficticio S.A.</xNome>
+        <enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>001</cProd><xProd>Parafuso sextavado M8</xProd><CFOP>5102</CFOP><qCom>100</qCom><vUnCom>1.50</vUnCom><vProd>150.00</vProd></prod></det><det nItem="2"><prod><cProd>002</cProd><xProd>Porca M8</xProd><CFOP>5102</CFOP><qCom>200</qCom><vUnCom>0.75</vUnCom><vProd>150.00</vProd></prod></det>
+      <total><ICMSTot><vProd>300.00</vProd><vDesc>0.00</vDesc><vFrete>10.00</vFrete>
+        <vSeg>0.00</vSeg><vOutro>0.00</vOutro><vST>0.00</vST><vIPI>0.00</vIPI><vNF>310.00</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

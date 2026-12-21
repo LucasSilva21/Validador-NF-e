@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nfe-validator"
+version = "1.0.0"
+description = "Validador e extrator de NF-e e NFS-e (XML/PDF) com relatório em Excel"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["openpyxl>=3.1", "pypdf>=4.0", "defusedxml>=0.7"]
+
+[project.optional-dependencies]
+web = ["streamlit>=1.35"]
+dev = ["pytest>=8", "pytest-cov>=5", "reportlab>=4"]
+
+[project.scripts]
+nfe-validator = "nfe_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
